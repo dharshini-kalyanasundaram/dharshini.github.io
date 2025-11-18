@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="mediaqueries.css" />
+    </head>
+    <body>
+        <script src="script.js"></script>
+    </body>
+    <nav id="desktop-nav">
+        <div class="logo">Dharshini Kalyanasundaram</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Dharshini Kalyanasundaram</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="togglemenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="togglemenu()">About</a></li>
+                <li><a href="#skills" onclick="togglemenu()">Skills</a></li>
+                <li><a href="#projects" onclick="togglemenu()">Projects</a></li>
+                <li><a href="#contact" onclick="togglemenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section__pic-container">
+            <img src="./assets/IMG_20250928_225827_501.jpg" alt="Dharshini profile picture">
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1">Hello,I'm</p>
+            <h1 class="title">Dharshini</h1>
+            <p class="section__text__p2">Frontend Developer</p>
+            <div class="btn-container">
+                <button 
+                class="btn btn-color-2" 
+                onclick="window.open('./assets/Dharshini__Resume.pdf')"
+                >Download CV
+            </button>
+            <button 
+                class="btn btn-color-1" 
+                onclick="location.href('./#contact')">
+                Contact Info
+            </button>
+            </div>
+            <div id="socials-container">
+                <img src="./assets/linkedin.png" alt="My linkedln profile" 
+                class="icon" 
+                onclick="location.href='https://linkedin.com/in/Dharshini-Kalyanasundaram'">
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section__text__p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section-pic-container">
+                <img src="./assets/InShot_20251117_200640961.jpg" alt="profile picture"
+                class="about-pic" width="300px" height="400px" />
+            </div>
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/experience.png"
+                        alt="experience icon"
+                        class="icon"
+                        />
+                        <h3>Certificate</h3>
+                        <p>VR Application Developemnt Certification</p>
+                    </div>
+                    <div class="details-container">
+                      <img src="./assets/education.png"
+                        alt="education icon"
+                        class="icon"
+                        />
+                        <h3>Education</h3>
+                        <p>Master of Computer Applications <br />Bachelor of Computer Applications</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p><br><br>I'm a dedicated and detail-oriented individual with a strong interest in technology and problem-solving.I enjoy creating clean,user-friendly designs and continuously improving my skills in HTML,CSS, and JavaScript.I'm passionate about learning,building projects, and growing as a developer.</p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="arrow icon" class="icon arrow"
+        onclick="location.href='./Skills'"
+        />
+    </section>
+    <section id="skills">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Skills</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Programming Languages</h2>
+                    <div class="article-container">
+                        <article>
+                            <div>
+                                <h4>HTML</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>CSS</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>JavaScript</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>SQL</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>Python</h4>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Technologies and tools</h2>
+                    <div class="article-container">
+                        <article>
+                            <div>
+                                <h4>Unity</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>Microsoft Word</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>Microsoft Excel</h4>
+                            </div>
+                        </article>
+                         <article>
+                            <div>
+                                <h4>Email Systems</h4>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+<img src="./assets/arrow.png" alt="arrow icon" class="icon arrow"
+        onclick="location.href='./skills'"
+        />
+    </section>
+    <section id="projects">
+        <p class="section__text__p1">Browse My Recent</p>
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+        <div class="experience-details-container color-container">
+            <div class="article-container">
+                <h2>Virtual Reality-Based Immersive Shooting Experience </h2>
+            </div>
+            <p><br><br>Developed a VR-based shooting simulation in Unity with immersive 3D environments,real-time performance feedback, and enhanced UI,improving user engagement,learning efficiency, response time, and
+ overall usability through iterative testing and team collaboration.
+</p>
+<div class="btn-container">
+</div>
+        </div>
+        </div>
+        </div>
+        <div class="experience-details-container color-container">
+            <div class="article-container">
+                <h2><br><br>Corn Leaf Disease Assortment using DenseNet Architecture</h2>
+            </div>
+            <p><br><br>Developed a DenseNet-based corn leaf disease classification model
+ with 92% accuracy,enhanced robustness through data augmentation,
+ reduced misclassification via tuning and regularization, deployed it
+ on a web dashboard for improved accessibility, and optimized
+ training time by 18% while maintaining high accuracy.
+</p>
+<div class="btn-container">
+</div>
+        </div>
+       <img src="./assets/arrow.png" alt="arrow icon" class="icon arrow"
+        onclick="location.href='./projects'"
+        />
+    </section>
+    <section id="contact">
+        <p class="section__text__p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="email icon" class="icon contact-icon"
+                />
+                <p><a href="mailto:dharshinikalyan2002@gmail.com">dharshinikalyan2002@gmail.com</a></p>
+            </div>
+                        <div class="contact-info-container">
+                <img src="./assets/linkedin.png" alt="linkedin icon" class="icon contact-icon"
+                />
+                <p><a href="https://linkedin.com/in/Dharshini-Kalyanasundaram">LinkedIn</a></p>
+                <img src="./assets/arrow.png" alt="arrow icon" class="icon arrow"
+        onclick="location.href='./contact'"
+        />
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            </div>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
